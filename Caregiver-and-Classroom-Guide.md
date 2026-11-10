@@ -82,3 +82,13 @@ Technology can fail, batteries run out, and devices cannot go into swimming pool
 3. Use your browser's Print feature (`Ctrl+P` on Windows/Linux, `Cmd+P` on macOS, or Share &rarr; Print on iPad).
 4. Select **Landscape** orientation and ensure background graphics are enabled.
 5. Print the page, laminate it with plastic, and store it in the communicator's backpack or wheelchair pouch.
+
+---
+
+## 6. Immediate Support for Autism Families & Classroom Teams
+
+If you are an autism parent, special education teacher, speech therapist, or instructional aide and encounter an obstacle, software bug, or accessibility issue:
+
+- **Immediate Support Email**: **[support@bridgeaac.org](mailto:support@bridgeaac.org?subject=Urgent%20Family%20Support%20-%20BridgeAAC)**
+- **Fast Family Accommodations**: We understand how crucial communication access is every single minute. We prioritize family and classroom requests for immediate resolution.
+- **Legal & Clinical Notes**: Review our complete [Legal & Medical Disclaimer](Legal-and-Medical-Disclaimer).

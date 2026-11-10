@@ -25,8 +25,12 @@
 #### Global & Technical
 - [Languages & RTL Localization](Languages-and-Localization)
 - [Architecture & Build Guide](Technical-Architecture-and-Deployment)
+- [Legal & Medical Disclaimer](Legal-and-Medical-Disclaimer)
 
 ---
+
+**Immediate Family Support**
+- [Email Support (support@bridgeaac.org)](mailto:support@bridgeaac.org?subject=Urgent%20Family%20Support%20-%20BridgeAAC)
 
 **External Links**
 - [Live Web App (bridgeaac.org)](https://bridgeaac.org)

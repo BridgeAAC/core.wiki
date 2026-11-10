@@ -61,6 +61,16 @@ Explore the complete system documentation:
 | **[Languages & Localization](Languages-and-Localization)** | Breakdown of all 10 supported languages, RTL Arabic engine, multilingual keyboards, and prediction. | International Users, SLPs |
 | **[Technical Architecture & Build](Technical-Architecture-and-Deployment)** | Deep technical look at IndexedDB, OPFS, SQLite WASM, Piper ONNX, Electron, Swift, and CI/CD. | Developers, Contributors |
 | **[Troubleshooting & FAQ](Troubleshooting-and-FAQ)** | Solutions for audio silence, offline storage limits, TouchChat file imports, and switch setups. | All Users |
+| **[Legal & Medical Disclaimer](Legal-and-Medical-Disclaimer)** | Critical medical disclaimers, limitation of liability, and third-party trademark notices. | All Users |
+
+---
+
+## Immediate Support for Autism Parents & Families
+
+If you are an autism parent, caregiver, special education teacher, or therapist and run into any bug, crash, display issue, or accessibility roadblock affecting a communicator:
+
+> [!IMPORTANT]
+> **Priority Family Support**: Contact us directly at **[support@bridgeaac.org](mailto:support@bridgeaac.org?subject=Urgent%20Family%20Support%20-%20BridgeAAC)**. We prioritize bug fixes and accommodations for non-speaking individuals and families immediately.
 
 ---
 

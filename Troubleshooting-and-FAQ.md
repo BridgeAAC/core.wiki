@@ -77,6 +77,13 @@ There are no subscription fees, no locked "pro" features, no in-app purchases, n
 
 ---
 
+### Q: I am an autism parent or educator with an urgent issue or bug. How can I get immediate support?
+- **Immediate Family Support Email**: Email us directly at **[support@bridgeaac.org](mailto:support@bridgeaac.org?subject=Urgent%20Family%20Support%20-%20BridgeAAC)**.
+- We understand how critical reliable communication is for daily life, school, and emotional regulation. We prioritize family and clinician bug reports and will work to fix issues as quickly as possible.
+
+---
+
 ### Q: How can I contribute or report a bug?
 - **GitHub Repository**: Visit [github.com/bridgeaac/core](https://github.com/bridgeaac/core) to submit bug reports, feature requests, or pull requests.
 - **Clinical & SLP Feedback**: We actively seek guidance from Speech-Language Pathologists, educators, and AAC users to improve accessibility, layout fidelity, and clinical efficacy.
+- **Legal Terms**: See our complete [Legal & Medical Disclaimer](Legal-and-Medical-Disclaimer).

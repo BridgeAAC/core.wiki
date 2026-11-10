@@ -133,3 +133,13 @@ Once BridgeAAC is open, complete these four steps for an optimal communication e
 - Enter a 4-digit PIN (e.g., `1234`).
 - Toggle **Protect Edit Mode** and **Protect Settings**.
 - Now the communicator cannot accidentally delete buttons or alter configurations during daily use.
+
+---
+
+## 6. Immediate Support for Autism Parents & Educators
+
+If you are setting up BridgeAAC for a non-speaking child, student, or therapy client and encounter an installation barrier or need an urgent fix:
+
+- **Immediate Support Email**: **[support@bridgeaac.org](mailto:support@bridgeaac.org?subject=Urgent%20Family%20Support%20-%20BridgeAAC)**
+- **Priority Handling**: We prioritize family and classroom setup requests immediately.
+- **Legal Terms**: Please review our [Legal & Medical Disclaimer](Legal-and-Medical-Disclaimer).
