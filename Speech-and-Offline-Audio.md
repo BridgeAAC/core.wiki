@@ -123,3 +123,15 @@ Certain family names, nicknames, medical terminology, and brand names are mispro
 ### Voice Model Download Fails or Freezes
 1. **Private Browsing / Incognito**: Private browsing modes in Safari and Chrome block persistent IndexedDB and OPFS storage. Make sure BridgeAAC is running in standard mode or installed as a PWA.
 2. **Device Storage Full**: Neural voice models require approximately 20–35 MB of free disk space. Check device storage in `Settings > General > iPad Storage`.
+
+---
+
+## 7. Custom Voice Server & Local Mirroring
+
+If you run BridgeAAC in a school district, clinic, hospital, or home server environment with restricted internet access, you can host Piper voice models on your own local HTTP(S) server or NAS:
+
+1. Copy the desired `.onnx` and `.onnx.json` files to your server (e.g., `https://voices.bridgeaac.org` or `http://192.168.1.100:8080/voices/`).
+2. Ensure your server sends standard CORS headers (`Access-Control-Allow-Origin: *`).
+3. In BridgeAAC, navigate to **Settings** &rarr; **Speech** &rarr; **Voice Download Server / Mirror**.
+4. Enter your custom server URL and tap **Test Connection**.
+5. When downloading neural voices, BridgeAAC queries your local server first before falling back to distributed global mirrors.
