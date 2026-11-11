@@ -22,10 +22,10 @@
   - Passcode Caregiver Notes
 - [Caregiver & Classroom Guide](Caregiver-and-Classroom-Guide)
 
-#### Global & Technical
+#### Compliance, Privacy & Architecture
+- [Privacy, HIPAA & Security](Privacy-HIPAA-and-Security)
 - [Languages & RTL Localization](Languages-and-Localization)
 - [Architecture & Build Guide](Technical-Architecture-and-Deployment)
-- [App Store & Google Play Publishing](App-Store-and-Google-Play-Publishing)
 - [Legal & Medical Disclaimer](Legal-and-Medical-Disclaimer)
 
 ---
