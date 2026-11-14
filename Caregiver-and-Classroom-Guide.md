@@ -36,9 +36,9 @@ To ensure the device remains a true communication tool rather than a toy, keep B
 
 ### BridgeAAC App PIN Protection
 1. In BridgeAAC, tap **Settings** (gear icon) &rarr; **PIN Lock** tab.
-2. In the **PIN Code** box, enter a 4-digit code known only to parents and staff.
+2. In the **New PIN** box, enter a code known only to parents and staff, then tap **Set PIN**.
 3. Once set, the student can communicate freely on the board, but tapping the Edit pencil, Vocab manager, or Settings gear instantly prompts for the PIN keypad.
-4. To remove the PIN, clear the field so it is blank. For complete configuration instructions, see the [Settings & Configuration Guide](Settings-and-Configuration).
+4. To remove the PIN, leave the **New PIN** box blank and tap **Remove PIN**. The PIN stops accidental changes. It is not encryption. Caregiver Notes are encrypted separately when you set a notes passcode. For complete configuration instructions, see the [Settings & Configuration Guide](Settings-and-Configuration).
 
 ---
 
@@ -65,7 +65,7 @@ AAC devices are prone to being dropped, submerged in water, or lost. **Never let
 
 ### Weekly Backup Routine:
 1. Tap **Vocab** in the top navigation bar.
-2. Tap **Export** &rarr; **Export as BridgeAAC (`.bridge`)** or **Export as TouchChat (`.ce`)**.
+2. Tap **Export** &rarr; **Export as BridgeAAC (`.bridge`)** or **Export as AAC Backup (`.ce`)**.
 3. Save the file with a date stamp (e.g., `BridgeAAC_Backup_Emily_2026-11-09.bridge`).
 4. Upload the file to Google Drive, iCloud, or email it to the therapist.
 5. If the iPad is broken or replaced, open BridgeAAC on the new device, tap **Vocab** &rarr; **Import File**, and restore the entire vocabulary in seconds.
